@@ -23,4 +23,4 @@ Pixel Perfect is also nicely integrated with **Firebug.next**, so if you have Fi
 
 ![](https://raw.githubusercontent.com/firebug/pixel-perfect/master/docs/images/firebug-integration.png)
 
-Are you missing a feature, please [create a report](https://github.com/firebug/pixel-perfect/issues)!
+Are you missing a feature, please [create a report](https://github.com/firebug/pixel-perfect/issues)
