@@ -8,10 +8,10 @@ Pixel Perfect is a Firefox extension that allows web developers and designers to
 # Installation
 New Pixel Perfect 2.0 (currently beta) can be downloaded from [here](http://getfirebug.com/releases/pixel-perfect/)
 
-You should see a new Pixel Perfect button at the top-rigth corner of your browser window after installation.
+You should see a new Pixel Perfect button at the top-right corner of your browser window after installation.
 
 ![](https://raw.githubusercontent.com/firebug/pixel-perfect/master/docs/images/start-button.png)
 
-And here is the final PixelPerfect UI.
+And here is the final Pixel Perfect UI that you can open by clicking on the button above.
 
 ![](https://raw.githubusercontent.com/firebug/pixel-perfect/master/docs/images/popup-panel.png)
