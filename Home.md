@@ -3,7 +3,7 @@ Pixel Perfect is a Firefox extension that allows web developers and designers to
 * The minimum required browser version is **Firefox 36** (current release)
 * Firebug doesn't have to be installed
 
-[Download](http://getfirebug.com/releases/pixelperfect/) latest Pixel Perfect 2.0 (currently beta) 
+[Download](http://getfirebug.com/releases/pixelperfect/2.0) latest Pixel Perfect 2.0 (currently beta) 
 
 # Features
 * Support for multiple overlays within a page
