@@ -5,5 +5,13 @@ Pixel Perfect is a Firefox extension that allows web developers and designers to
 * Persistence of the overlay list
 * Drag and drop of overlays within a page
 
- 
+# Installation
+New Pixel Perfect 2.0 (currently beta) can be downloaded from [here](http://getfirebug.com/releases/pixel-perfect/)
 
+You should see a new Pixel Perfect button at the top-rigth corner of your browser window after installation.
+
+![](https://raw.githubusercontent.com/firebug/pixel-perfect/master/docs/images/start-button.png)
+
+And here is the final PixelPerfect UI.
+
+![](https://raw.githubusercontent.com/firebug/pixel-perfect/master/docs/images/popup-panel.png)
