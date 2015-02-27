@@ -18,3 +18,7 @@ You should see a new Pixel Perfect button at the top-right corner of your browse
 And here is the final Pixel Perfect UI that you can open by clicking on the button above.
 
 ![](https://raw.githubusercontent.com/firebug/pixel-perfect/master/docs/images/popup-panel.png)
+
+Pixel Perfect is also nicely integrated with Firebug.next, so if you have Firebug installed you'll also see a Pixel Perfect button in the Style Editor panel.
+
+![](https://raw.githubusercontent.com/firebug/pixel-perfect/master/docs/images/firebug-integration.png)
