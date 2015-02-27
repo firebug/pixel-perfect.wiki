@@ -22,3 +22,5 @@ And here is the final Pixel Perfect UI that you can open by clicking on the butt
 Pixel Perfect is also nicely integrated with **Firebug.next**, so if you have Firebug installed you'll also see a Pixel Perfect button in the Style Editor panel. Note that you can download the latest Firebug.next version from [the releases page](https://github.com/firebug/firebug.next/releases)
 
 ![](https://raw.githubusercontent.com/firebug/pixel-perfect/master/docs/images/firebug-integration.png)
+
+Are you missing a feature, please [create a report](https://github.com/firebug/pixel-perfect/issues)!
