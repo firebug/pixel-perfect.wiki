@@ -26,7 +26,7 @@ Pixel Perfect is also nicely integrated with **Firebug.next**, so if you have Fi
 
 Are you missing a feature? Please [create a report](https://github.com/firebug/pixel-perfect/issues)
 
-# Designing HTML Forms (example scenario)
+# HTML Forms (example scenario)
 Let's see a few more screenshots showing why Pixel Perfect is useful when designing a page. The screenshot below shows Pixel Perfect panel with one layer created. The layer shows a form that has been designed e.g. in graphical program. This is how the real HTML form should look like.
 
 ![](https://raw.githubusercontent.com/firebug/pixel-perfect/master/docs/images/layer-form-panel.png)
