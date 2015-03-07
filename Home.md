@@ -6,9 +6,9 @@ Pixel Perfect is a Firefox extension that allows web developers and designers to
 [Download](http://getfirebug.com/releases/pixelperfect/2.0) latest Pixel Perfect 2.0 (currently beta) 
 
 # Features
-* Support for multiple overlays within a page
-* Persistence of the overlay list
-* Drag and drop of overlays within a page
+* Support for multiple layers within a page
+* Persistence of the layer list
+* Drag and drop of layers within a page
 * Support for remote devices such as mobile phones
 
 # Installation
