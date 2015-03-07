@@ -35,7 +35,7 @@ An the next screenshot shows how the form template is overlaying the page.
 
 ![](https://raw.githubusercontent.com/firebug/pixel-perfect/master/docs/images/layer-form-page.png)
 
-See, only the form heading is actually rendered by the page and it doesn't quite match. But yes, this is now on shoulders of a developer to make sure that the HTML page looks exactly like the provided template. The good news is the there are handy in-browser developer tools (see the bottom of the screenshot) that help tweaking the HTML/CSS to pixel perfection.
+See, only the form heading is actually rendered by the page and it doesn't quite match. But yes, this is now on shoulders of a developer to make sure that the HTML page looks exactly like the provided template. The good news is that there are handy in-browser developer tools (see the bottom of the screenshot) that help tweaking the HTML/CSS to pixel perfection.
 
 
 
