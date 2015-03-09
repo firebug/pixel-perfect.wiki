@@ -13,5 +13,4 @@ Pixel Perfect is integrated with [Travis](https://travis-ci.org/firebug/pixel-pe
 TBD
 
 ## Translations
-
-TBD
+Pixel Perfect translations are maintained on BabelZilla.org. If you want to became a translator create an account on the site and join the Pixel Perfect team! You can also read [forum](http://www.babelzilla.org/forum/index.php?showtopic=7646&b=1&st=0&p=0&#entry0) dedicated to Pixel Perfect. If you see an issue with existing translations create a [report](https://github.com/firebug/pixel-perfect/issues).
