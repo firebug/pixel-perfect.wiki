@@ -9,6 +9,14 @@ Make changes in the source code
 3. Run `jpm run -b nightly` in the source directory (learn more about [jpm commands](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/jpm#Command_reference))
 4. Send a pull request (read about [using pull requests](https://help.github.com/articles/using-pull-requests/))
 
+## Repository Structure
+Structure of the extension follows Jetpack standards.
+
+* **data** HTML pages
+* **chrome** Stylesheets, localization files
+* **lib** Javascript files.
+* **test** Test files
+
 ## Testing
 Pixel Perfect is integrated with [Travis](https://travis-ci.org/firebug/pixel-perfect) (hosted continuous integration service).
 
