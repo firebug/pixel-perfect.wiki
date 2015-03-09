@@ -17,7 +17,7 @@ Structure of the extension follows Jetpack standards.
 * **lib** Javascript files.
 * **test** Test files
 
-## Testing
+## Testing [![Build Status](https://api.travis-ci.org/firebug/pixel-perfect.png)](https://travis-ci.org/firebug/pixel-perfect)
 Pixel Perfect is integrated with [Travis](https://travis-ci.org/firebug/pixel-perfect) (hosted continuous integration service).
 
 In order to run all Pixel Perfect test locally on your machine, type the following command in the source directory:
