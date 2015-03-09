@@ -31,5 +31,12 @@ All tests are located within [test](https://github.com/firebug/pixel-perfect/tre
 ## Translations
 Pixel Perfect translations are maintained on BabelZilla.org. If you want to became a translator create an account on the site and join the Pixel Perfect team! You can also read [forum](http://www.babelzilla.org/forum/index.php?showtopic=7646&b=1&st=0&p=0&#entry0) dedicated to Pixel Perfect. If you see an issue with existing translations create a [report](https://github.com/firebug/pixel-perfect/issues).
 
+## Contact Us
+There are several ways how you can reach folks behind this extension
+
+* [Newsgroups](https://groups.google.com/forum/#!forum/firebug) We are using the same group as for Firebug.
+* [Issue List](https://github.com/firebug/pixel-perfect/issues) Just file a bug (or request for feature) report directly.
+* [Online Chat](https://gitter.im/firebug/pixel-perfect?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) Join the Pixel Perfect room [![Join the chat at https://gitter.im/firebug/pixel-perfect](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/firebug/pixel-perfect?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
 ## License
 Pixel Perfect is based on [BSD License](https://github.com/firebug/pixel-perfect/blob/master/license.txt).
