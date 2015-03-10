@@ -1,13 +1,14 @@
 Pixel Perfect is an open source project and we are open for patches. If you find an issue, or want a new feature, create a new report in our [issue tracker](https://github.com/firebug/pixel-perfect/issues).
 
-## Patches
-Read following instructions describing how to hack on Pixel Perfect.
+## Hack on Pixel Perfect
+Read following instructions describing how to contribute to the project.
 
 1. Install JPM: `npm install jpm -g` (read more about [installing jpm](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/jpm#Installation))
 2. Get Pixel Perfect source: `git clone https://github.com/firebug/pixel-perfect.git`
-Make changes in the source code
-3. Run `jpm run -b nightly` in the source directory (learn more about [jpm commands](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/jpm#Command_reference))
-4. Send a pull request (read about [using pull requests](https://help.github.com/articles/using-pull-requests/))
+3. Install required modules NPM modules: `npm install`
+4. Make changes in the source code
+5. Run `jpm run -b nightly` in the source directory (learn more about [jpm commands](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/jpm#Command_reference))
+6. Send a pull request (read about [using pull requests](https://help.github.com/articles/using-pull-requests/))
 
 ## Repository Structure
 Structure of the extension follows Jetpack standards.
