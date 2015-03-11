@@ -5,13 +5,17 @@ Pixel Perfect is a Firefox extension that allows web developers and designers to
 
 [Download](http://getfirebug.com/releases/pixelperfect/2.0) latest Pixel Perfect 2.0 (currently beta) 
 
+You can also [help or contribute](https://github.com/firebug/pixel-perfect/wiki/Developer-Guide) to the project
+
 # Features
 * Support for multiple layers within a page
 * Persistence of the layer list
 * Drag and drop of layers within a page
 * Support for remote devices such as mobile phones
+* Customize layer's opacity
+* Locking layers
 
-# Installation
+# Start with Pixel Perfect
 You should see a new Pixel Perfect button at the top-right corner of your browser window after installation.
 
 ![](https://raw.githubusercontent.com/firebug/pixel-perfect/master/docs/images/start-button.png)
@@ -26,7 +30,7 @@ Pixel Perfect is also nicely integrated with **Firebug.next**, so if you have Fi
 
 Are you missing a feature? Please [create a report](https://github.com/firebug/pixel-perfect/issues)
 
-# HTML Forms (example scenario)
+# Example Layer
 Let's see a few more screenshots showing why Pixel Perfect is useful when designing a page. The screenshot below shows Pixel Perfect panel with one layer created. The layer shows a form mockup designed in a graphical program. This is how the real HTML form should look like.
 
 ![](https://raw.githubusercontent.com/firebug/pixel-perfect/master/docs/images/layer-form-panel.png)
