@@ -5,7 +5,7 @@ Pixel Perfect is a Firefox extension that allows web developers and designers to
 
 [Download](http://getfirebug.com/releases/pixelperfect/2.0) latest Pixel Perfect 2.0 (currently beta) 
 
-You can also [help or contribute](https://github.com/firebug/pixel-perfect/wiki/Developer-Guide) to the project
+[Get involved](https://github.com/firebug/pixel-perfect/wiki/Developer-Guide)
 
 # Features
 * Support for multiple layers within a page
