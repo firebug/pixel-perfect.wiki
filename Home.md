@@ -1,6 +1,6 @@
 Pixel Perfect is a Firefox extension that allows web developers and designers to easily overlay a web composition with semi-transparent layers (images). These layers can be consequently used for per pixel comparison between the page and a layer.
 
-* The minimum required browser version is **Firefox 36** (current release)
+* The minimum required browser version is **Firefox 36**
 * Firebug doesn't have to be installed (but Pixel Perfect is integrated if it's available)
 
 [Download](https://addons.mozilla.org/cs/firefox/addon/pixel-perfect/) latest Pixel Perfect 2.0
