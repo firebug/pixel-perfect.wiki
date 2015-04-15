@@ -10,6 +10,14 @@ Read following instructions describing how to contribute to the project.
 5. Run `jpm run -b nightly` in the source directory (learn more about [jpm commands](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/jpm#Command_reference))
 6. Send a pull request (read about [using pull requests](https://help.github.com/articles/using-pull-requests/))
 
+
+## Build XPI
+Building the final XPI package is done through JPM.
+
+`jpm xpi`
+
+Note that `jpm` is using new _bootstrap.js_ file that is only compatible with Firefox 38+. If you want to support Firefox 37 you need to download previous version of the _bootstrap.js_ from [jpm core](https://github.com/erikvold/jpm-core). You need to check out tag [0.0.5](https://github.com/erikvold/jpm-core/releases/tag/0.0.5) to get the right version.
+
 ## Repository Structure
 Structure of the extension follows Jetpack standards.
 
