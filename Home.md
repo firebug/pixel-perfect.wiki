@@ -41,5 +41,6 @@ An the next screenshot shows how the form template is overlaying the page.
 
 See, only the form heading is actually rendered by the page and it doesn't quite match. But yes, this is now on shoulders of a developer to make sure that the HTML page looks exactly like the provided template. The good news is that there are handy in-browser developer tools (see the bottom of the screenshot) that help tweaking the HTML/CSS to pixel perfection.
 
-
+# Blogging
+* [Hacks.mozilla.org](https://hacks.mozilla.org/2015/03/pixel-perfect-2-extension-for-firefox-developer-tools/)
 
